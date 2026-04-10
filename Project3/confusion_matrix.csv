@@ -1,0 +1,6 @@
+true\predicted,pen,wallet,mouse,phone,earphonecase
+pen,3,0,0,0,0
+wallet,0,3,0,0,0
+mouse,0,0,3,0,0
+phone,0,0,0,3,0
+earphonecase,0,0,0,0,3

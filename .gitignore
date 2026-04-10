@@ -1,0 +1,22 @@
+# Build output
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+
+# NuGet packages
+packages/
+
+# User-specific files
+*.vcxproj.user
+*.suo
+*.user
+.vs/
+
+# OS files
+Thumbs.db
+.DS_Store
